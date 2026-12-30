@@ -11,7 +11,7 @@ I'm an Electronics and Communication Engineering undergraduate at VIT Chennai. I
 | [**SafeStep**](https://github.com/PatelSahab30/SafeStep) | How can a walking stick sense obstacles ahead and changes in ground distance? | ESP32, ultrasonic sensors, C++ |
 | **GridPulse** | How can a microcontroller estimate selected harmonics in a voltage waveform? | STM32, ADC, Goertzel algorithm |
 | **Analog Pulse Monitor** | How can we make a fingertip pulse visible on an oscilloscope without a microcontroller? | PPG, analog filters, amplifiers |
-| **KeySure** | How much can key hold times and gaps between keystrokes tell us about a typist? | Python, Tkinter, statistics |
+| [**KeySure**](https://github.com/PatelSahab30/KeySure) | How much can key hold times and gaps between keystrokes tell us about a typist? | Python, Tkinter, statistics |
 
 ## What I'm exploring
 
