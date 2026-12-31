@@ -9,7 +9,7 @@ I'm an Electronics and Communication Engineering undergraduate at VIT Chennai. I
 | Project | Engineering question | Tools |
 | --- | --- | --- |
 | [**SafeStep**](https://github.com/PatelSahab30/SafeStep) | How can a walking stick sense obstacles ahead and changes in ground distance? | ESP32, ultrasonic sensors, C++ |
-| **GridPulse** | How can a microcontroller estimate selected harmonics in a voltage waveform? | STM32, ADC, Goertzel algorithm |
+| [**GridPulse**](https://github.com/PatelSahab30/GridPulse) | How can we track voltage and current harmonics and measure power factor as grid frequency changes? | STM32, C++, FFT, Goertzel, JavaScript |
 | [**PulseSense**](https://github.com/PatelSahab30/PulseSense) | How can we amplify a fingertip pulse signal while reducing clipping and 50 Hz interference? | TL082, analog filters, ngspice, Python |
 | [**PixelPure**](https://github.com/PatelSahab30/PixelPure) | How can noise estimates guide denoising while preserving edges and fine detail? [Live demo](https://patelsahab30.github.io/PixelPure/) | JavaScript, Python, 2D FFT, neural networks |
 | [**KeySure**](https://github.com/PatelSahab30/KeySure) | How much can key hold times and gaps between keystrokes tell us about a typist? | Python, Tkinter, statistics |
